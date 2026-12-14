@@ -1,5 +1,7 @@
 # Chaperone
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bvsj3ZDWpF)
+
 Dalamud plugin that shows who is targeting your friends. Think PeepingTom, but for other people.
 
 Add players to a watchlist. Whenever one of them is near you, Chaperone lists everyone targeting them, live, in a small window. If a stranger keeps a friend targeted for longer than a few seconds, you get a chat line with their name and a sound. The player you are currently targeting is watched the same way while you have them targeted, so you also learn when someone else is looking at the same person.
