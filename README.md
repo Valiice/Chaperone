@@ -54,3 +54,10 @@ Debug: sampler state and poll cost.
 ## Privacy
 
 Chaperone reads only what your client already has in memory to draw the players around you. Nothing is sent anywhere and nothing is written to disk except your own settings and watchlist.
+
+## Help and support
+
+Questions, bug reports and ideas are welcome on Discord: [join Vali's Plugins](https://discord.gg/bvsj3ZDWpF).
+
+The plugin is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/valiice). A donation is only a thank-you and buys nothing extra.
+
